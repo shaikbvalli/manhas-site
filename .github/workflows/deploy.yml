@@ -20,6 +20,12 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Stamp deploy on the page
+        run: |
+          STAMP="Deployed $(date -u +'%Y-%m-%d %H:%M UTC') · ${GITHUB_SHA:0:7}"
+          sed -i "s|<p class=\"deploy\" id=\"deploy-stamp\">.*</p>|<p class=\"deploy\" id=\"deploy-stamp\">${STAMP}</p>|" index.html
+          grep -F "$STAMP" index.html
+
       - name: Configure SSH
         env:
           SSH_KEY: ${{ secrets.SSH_KEY }}

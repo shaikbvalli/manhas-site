@@ -3,18 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Welcome Manhas Family</title>
+<meta name="robots" content="noindex, nofollow">
+<title>Welcome ManHas Family</title>
+<meta property="og:title" content="Welcome ManHas Family">
+<meta property="og:description" content="Together in love, memories, and every new milestone.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#10024;</text></svg>">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{
   font-family:system-ui,-apple-system,sans-serif;
   background:radial-gradient(circle at 50% 30%,#1e1b4b,#0f172a 65%,#020617);
   color:#f8fafc;min-height:100vh;display:flex;flex-direction:column;
-  justify-content:center;align-items:center;overflow:hidden;
-  position:relative;text-align:center;padding:1.5rem
+  justify-content:center;align-items:center;overflow-x:hidden;
+  position:relative;text-align:center;padding:2rem 1.5rem 4.5rem
 }
 .orb{
-  position:absolute;border-radius:50%;filter:blur(65px);opacity:.45;
+  position:fixed;border-radius:50%;filter:blur(65px);opacity:.45;
   pointer-events:none;animation:drift 12s ease-in-out infinite alternate
 }
 .o1{width:320px;height:320px;background:#f59e0b;top:8%;left:12%}
@@ -43,26 +47,33 @@ h1{
 .n3{background:rgba(251,191,36,.18);border:1px solid #fbbf24;color:#fde68a;animation-delay:1.6s}
 @keyframes fly{50%{transform:translateY(-14px) rotate(1.5deg)}}
 .card{
-  display:inline-block;padding:1.5rem 2rem;border-radius:24px;
+  display:inline-block;padding:1.5rem 2rem;border-radius:24px;max-width:100%;
   background:rgba(255,255,255,.05);backdrop-filter:blur(10px);
   border:1px solid rgba(255,255,255,.12);animation:float 4.5s ease-in-out infinite
 }
+.card svg{max-width:100%;height:auto}
 @keyframes float{50%{transform:translateY(-10px)}}
 .hp{transform-origin:210px 44px;animation:pulse 1.8s infinite}
 @keyframes pulse{50%{transform:scale(1.22)}}
 .k1{animation:hop 2.2s infinite}.k2{animation:hop 2.2s infinite .4s}.k3{animation:hop 2.2s infinite .8s}
 @keyframes hop{50%{transform:translateY(-6px)}}
-.deploy{margin:-1rem 0 1.5rem;color:#fde68a;font-size:.95rem;font-weight:700}
-footer{position:absolute;bottom:1rem;font-size:.85rem;color:#64748b}
+.nav-btn{
+  display:inline-block;margin-top:2rem;padding:.65rem 1.6rem;
+  border-radius:99px;background:rgba(251,191,36,.15);
+  border:1px solid rgba(251,191,36,.45);color:#fde68a;
+  font-weight:600;text-decoration:none;font-size:.95rem;
+  transition:background .2s ease,transform .2s ease
+}
+.nav-btn:hover{background:rgba(251,191,36,.28);transform:translateY(-2px)}
+footer{position:absolute;bottom:1rem;font-size:.85rem;color:#64748b;padding:0 1rem}
 </style>
 </head>
 <body>
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
   <div class="tag">MANHAS.ONLINE</div>
-  <h1>Welcome Manhas Family</h1>
+  <h1>Welcome ManHas Family</h1>
   <p class="sub">Together in love, memories, and every new milestone.</p>
-  <p class="deploy" id="deploy-stamp">Deploy pending</p>
   <div class="names">
     <span class="pill n1">&#10024; Hasnain</span>
     <span class="pill n2">&#10024; Manha</span>
@@ -78,7 +89,10 @@ footer{position:absolute;bottom:1rem;font-size:.85rem;color:#64748b}
 <circle cx="325" cy="85" r="17" fill="#fde68a"/><path d="M299 182C299 144 309 115 325 115S351 144 351 182Z" fill="#a78bfa"/>
 <path d="M95 140Q210 105 325 140" stroke="#fde68a" stroke-width="3" stroke-dasharray="4 6" opacity=".7"/>
 </svg></div>
+  <div>
+    <a href="contact.html" class="nav-btn">Contact Us &rarr;</a>
+  </div>
 </div>
-<footer>&copy; 2026 Manhas Family &bull; manhas.online</footer>
+<footer>&copy; 2026 Manhas Family &bull; Tirupati, India &bull; manhas.online</footer>
 </body>
 </html>
